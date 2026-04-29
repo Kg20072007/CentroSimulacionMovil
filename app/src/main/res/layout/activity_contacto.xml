@@ -1,0 +1,26 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/gris_fondo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:background="@color/sena_verde"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:title="Contacto"
+            app:titleTextColor="@color/blanco"/>
+
+        <TextView android:padding="16dp"
+            android:text="Tel: 0000000\nDirección: SENA\nUbicación: Monserrate"/>
+
+        <EditText
+            android:hint="Escribe tu mensaje aquí"/>
+    </LinearLayout>
+</ScrollView>

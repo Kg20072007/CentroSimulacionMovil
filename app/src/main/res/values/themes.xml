@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema principal de la app -->
+    <style name="Theme.CentroSimulacionSENA" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Colores principales del SENA -->
+        <item name="colorPrimary">@color/sena_verde</item>
+        <item name="colorPrimaryDark">@color/sena_verde_oscuro</item>
+        <item name="colorAccent">@color/sena_verde</item>
+
+        <!-- Fondo general -->
+        <item name="android:windowBackground">@color/gris_fondo</item>
+
+    </style>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colores institucionales SENA -->
+    <color name="sena_verde">#0B6B3A</color>
+    <color name="sena_verde_oscuro">#084D2A</color>
+
+    <!-- Colores base -->
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris_fondo">#F5F5F5</color>
+    <color name="negro">#000000</color>
+
+</resources>

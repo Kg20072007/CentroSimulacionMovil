@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/gris_fondo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Barra superior verde institucional -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:background="@color/sena_verde"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:title="Uso de Equipos"
+            app:titleTextColor="@color/blanco"/>
+
+        <!-- Lista de equipos del centro de simulación -->
+        <TextView
+            android:padding="24dp"
+            android:textSize="16sp"
+            android:text="• Monitor de signos vitales\n
+            • Simulador adulto de alta fidelidad\n
+            • Simulador pediátrico\n
+            • Desfibrilador\n
+            • Camillas hospitalarias\n
+            • Bombas de infusión\n
+            • Tensiómetros digitales\n
+            • Oxímetros\n
+            • Carro de paro"/>
+    </LinearLayout>
+</ScrollView>
